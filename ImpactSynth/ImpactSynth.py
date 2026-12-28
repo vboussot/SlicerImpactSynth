@@ -115,7 +115,6 @@ class ImpactSynthWidget(ScriptedLoadableModuleWidget):
             [
                 "VBoussot/MRSegmentator-KonfAI",
                 "VBoussot/TotalSegmentator-KonfAI",
-                "VBoussot/ImpactSeg",
                 "HCedric/IMPACTSeg",
             ],
         )
